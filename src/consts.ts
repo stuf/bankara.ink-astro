@@ -2,7 +2,7 @@
 // You can import this data from anywhere in your site by using the `import` keyword.
 
 export const SITE_TITLE = 'bankara.ink';
-export const SITE_DESCRIPTION = 'A collection of virtual photographs';
+export const SITE_DESCRIPTION = 'Kokoelma virtuaalisia valokuvia';
 
 export const IMAGE_SIZE = {
   sm: 240,

@@ -1,6 +1,6 @@
 ---
 title: |
-  "What happened?"
+  "Mitä nyt kävi?"
 description: ''
 pubDate: '2025-09-25'
 image: '../../assets/works/20250925-what-happened.jpg'
