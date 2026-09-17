@@ -1,0 +1,9 @@
+---
+title: Tyttöjen ilta
+description: ''
+pubDate: '2025-07-06'
+image: '../../assets/works/20250706-girls-night-out.jpg'
+tags:
+  - oc:cappy
+  - oc:pippy
+---

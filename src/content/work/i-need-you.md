@@ -1,5 +1,5 @@
 ---
-title: I need you
+title: Tarve
 description: ''
 pubDate: 2026-01-17
 image: ../../assets/works/20260118-i_need_you.jpg
@@ -9,6 +9,7 @@ tags:
   - lore
 related:
   - what-happened
+hideContent: true
 ---
 
 # Please...

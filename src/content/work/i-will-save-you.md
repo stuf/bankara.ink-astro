@@ -1,6 +1,6 @@
 ---
 title: |
-  "I will save you"
+  Pelastaja
 description: ''
 pubDate: '2024-12-27'
 image: '../../assets/works/20241227-i-will-save-you.jpg'
@@ -8,6 +8,7 @@ tags:
   - oc:cappy
   - oc:pippy
   - lore
+hideContent: true
 ---
 
 # "I will save you"
