@@ -2,7 +2,7 @@
 import { Image, Picture } from 'astro:assets';
 import MainLayout from './Main.astro';
 
-import backgroundImage from '../assets/frontpage-background-alt.jpg';
+import backgroundImage from '../assets/fp-new.jpg';
 ---
 
 <MainLayout image={backgroundImage.src}>
@@ -20,23 +20,9 @@ import backgroundImage from '../assets/frontpage-background-alt.jpg';
     <div class="p-24 space-y-12 max-md:px-12 max-md:space-y-8">
       <header class="text-white">
         <h1 class="text-6xl font-hero">
-          <span class="bg-black">bankara.ink</span>
+          <span class="bg-black">Closed permanently</span>
         </h1>
-        <h2 class="text-2xl">
-          <span class="bg-black">Kokoelma virtuaalisia valokuvia</span>
-        </h2>
       </header>
-
-      <nav>
-        <ul class="text-2xl gap-2 flex flex-col">
-          <li>
-            <a href="/tyot">Työt</a>
-          </li>
-          <!-- <li>
-            <a href="/journal">Päiväkirja</a>
-          </li> -->
-        </ul>
-      </nav>
     </div>
   </main>
 </MainLayout>
